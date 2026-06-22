@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "solveit-nbdev"
+  site-url: "https://1iis.github.io/solveit-nbdev"
+  description: "Template repository for nbdev projects in Solveit."
+  repo-branch: main
+  repo-url: "https://github.com/1iis/solveit-nbdev"
